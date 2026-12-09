@@ -1,0 +1,71 @@
+insert: used to enter the data into table
+syntax:
+-------
+--direct value = insert into tablename Values(---,--,--)
+--column with values = insert into tablename (column names ) Values("--","--") 
+
+To extract --use Select Query 
+create a table and insert values into table using insert command
+Error :-if column count doesn't match with value count.
+	- if column name is doesn't match with given name.
+Null - by Defalut it takes Null values 
+       if not inserted.
+-update: the update command used to update table data as per the condition.
+------- we can update table data in following ways
+-->single record update 
+->group level updates
+->table level update.
+
+Syntax:
+-------
+	*---Update Tablename SET Col_name = val(or) Exp,Col_name = val WHERE Condition;
+	*---UPDATE  STUDENTS SET AGE =AGE+1;-->ALL RECORDS IN A TABLE LEVEL
+	*---update students set couse ='mysql' where course = 'sql';-column level
+-Delete: the DELETE command is used to delete table records as per the condition
+Syntax:
+-------
+	*---DELETE FROM Tablename WHERE condition;
+use select operation to know the same records are exists or not in the table ,otherwise all related records are update OR delete.
+
+Select[3] * from[1] Students Where[2] age=7;--order of execution.
+--UPDATE Operations;
+create tables using students and marks
+-update student id 2,age by 1year[update students set age =age + 1 where id=2;]
+*check the data is updated or not by SELECT operation based on condition 
+-update 7 classstudents age by 1year[update students set age=age + 1 where class=7;]
+*check the data is updated or not by SELECT operation based on condition
+-promote all students to next class[update students set class=Class+1;]
+*check the data is updated or not by SELECT operation based on condition
+ Sometime sql sets to enable or disable the safe mode in MYSQL to protect the data:
+	---:SET sql_safe_updates = 0;[Disable]
+	---:SET sql_safe_updates = 1;[Enable]
+
+--DELETE Operations;
+--delete student id -1 record[DELETE FROM Students where id=-1;]
+--[select operation: select * from students where id =-1;]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
